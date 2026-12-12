@@ -1,0 +1,23 @@
+# Compiled executables
+telemetry
+*.o
+*.out
+
+# Debug files
+*.core
+core
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
+# Generated binary files
+data/*.bin
+
+# Operating system files
+.DS_Store
+Thumbs.db
